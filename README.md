@@ -10,11 +10,11 @@ task styling. No JavaScript or external libraries are used.
 Todoapp/
 ├── index.html
 ├── css/
-│   └── styles.css
+│   └── style.css
 └── README.md
 ```
 
 ## Run
 
 Open `index.html` in a web browser. The stylesheet is loaded from
-`css/styles.css`.
+`css/style.css`.
